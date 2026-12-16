@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moncef Hocine</title>
+<meta name="description" content="Mohamed AbdelMoncef Hocine, software engineer in Algiers and co-founder of LogisHub. New portfolio coming soon.">
+<meta name="theme-color" content="#0E1116">
+<style>
+  :root{--bg:#F6F6F3;--ink:#121418;--soft:#555A63;--line:#DCDCD6;--accent:#1E4FC6;color-scheme:light}
+  @media (prefers-color-scheme:dark){:root{--bg:#0E1116;--ink:#ECEDEF;--soft:#A3A8B2;--line:#2A2E36;--accent:#8EAEF5;color-scheme:dark}}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,sans-serif;font-size:18px;line-height:1.6;display:flex;flex-direction:column}
+  main{flex:1;display:flex;align-items:center;padding:48px max(20px,env(safe-area-inset-right)) 48px max(20px,env(safe-area-inset-left))}
+  .box{max-width:640px;margin:0 auto;width:100%}
+  .langs{display:flex;gap:4px;margin-bottom:40px}
+  .langs button{font:inherit;font-size:15px;background:none;border:1px solid var(--line);color:var(--soft);min-height:40px;min-width:44px;padding:0 12px;border-radius:8px;cursor:pointer}
+  .langs button[aria-pressed="true"]{border-color:var(--ink);color:var(--ink)}
+  h1{font-size:clamp(34px,7vw,56px);line-height:1.05;margin:0;letter-spacing:-.02em}
+  .ar-name{font-size:clamp(26px,5vw,38px);margin:8px 0 0;color:var(--soft)}
+  p.role{margin:24px 0 0;font-size:20px}
+  p.soon{margin:12px 0 0;color:var(--soft)}
+  ul{list-style:none;padding:0;margin:36px 0 0;border-top:1px solid var(--line)}
+  li a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+  li a:hover span:first-child{color:var(--accent)}
+  li a span:last-child{color:var(--soft);font-size:15px;direction:ltr;overflow-wrap:anywhere;text-align:end}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  footer{padding:20px max(20px,env(safe-area-inset-left));text-align:center;color:var(--soft);font-size:14px}
+  [dir="rtl"] body{line-height:1.8}
+</style>
+</head>
+<body>
+<main>
+  <div class="box">
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+    </div>
+    <h1>Moncef Hocine</h1>
+    <p class="ar-name" lang="ar" dir="rtl">محمد عبد المنصف حسين</p>
+    <p class="role" data-t="role">Software engineer in Algiers. Co-founder of LogisHub.</p>
+    <p class="soon" data-t="soon">My new portfolio is on its way. Until then, you can reach me here:</p>
+    <ul>
+      <li><a href="mailto:moncef.hocinee@gmail.com"><span data-t="email">Email</span><span>moncef.hocinee@gmail.com</span></a></li>
+      <li><a href="https://www.linkedin.com/in/mohamed-abdel-moncef-hocine" rel="noopener">LinkedIn<span>mohamed-abdel-moncef-hocine</span></a></li>
+      <li><a href="https://github.com/moxer-mmh" rel="noopener">GitHub<span>moxer-mmh</span></a></li>
+      <li><a href="https://www.upwork.com/freelancers/~01b7537e0d1f510e06" rel="noopener">Upwork<span>Rising Talent</span></a></li>
+      <li><a href="https://logishub.app" rel="noopener">LogisHub<span>logishub.app</span></a></li>
+    </ul>
+  </div>
+</main>
+<footer>© 2026 Mohamed AbdelMoncef Hocine</footer>
+<script>
+  var T={
+    en:{role:"Software engineer in Algiers. Co-founder of LogisHub.",soon:"My new portfolio is on its way. Until then, you can reach me here:",email:"Email"},
+    fr:{role:"Ingénieur logiciel à Alger. Cofondateur de LogisHub.",soon:"Mon nouveau portfolio arrive bientôt. En attendant, vous pouvez me joindre ici :",email:"Courriel"},
+    ar:{role:"مهندس برمجيات في الجزائر العاصمة، وشريك مؤسس لـ LogisHub.",soon:"موقعي الجديد قيد الإنجاز. في الأثناء، يمكنك التواصل معي هنا:",email:"البريد الإلكتروني"}
+  };
+  function setLang(l){
+    document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+    document.querySelectorAll("[data-t]").forEach(function(el){el.textContent=T[l][el.dataset.t]});
+    document.querySelectorAll(".langs button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===l)});
+    try{localStorage.setItem("lang",l)}catch(e){}
+  }
+  document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){setLang(b.dataset.lang)})});
+  var s=null;try{s=localStorage.getItem("lang")}catch(e){}
+  if(!s){var n=(navigator.language||"en").slice(0,2);s=T[n]?n:"en"}
+  setLang(T[s]?s:"en");
+</script>
+</body>
+</html>
