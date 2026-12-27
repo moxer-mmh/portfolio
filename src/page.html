@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moncef Hocine</title>
+<meta name="description" content="Moncef Hocine, software engineer in Algiers and co-founder of LogisHub. Websites, mobile apps, AI assistants and embedded software.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Cairo:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07090c);--ink:light-dark(#06142b,#f3f7fc);--mute:light-dark(#46546b,#a9b6c8);--line:light-dark(#cfd8e6,#1f2a3a);--link:light-dark(#0a4fd0,#4dbdff);--deep:light-dark(#06142b,#030f22);--edge:light-dark(#06142b,#e8f3ff);--el:#00a3ff;--co:#0a4fd0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 Archivo,Cairo,system-ui,sans-serif;overflow-x:clip}
+:lang(ar) body,html[lang=ar] body{font-family:Cairo,Archivo,sans-serif;line-height:1.8}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,.big{font-weight:750;font-stretch:112%;line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+html[lang=ar] :is(h1,h2,h3,.big){letter-spacing:0;line-height:1.35}
+a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--el);outline-offset:3px}
+.w{max-width:1280px;margin-inline:auto;padding-inline:clamp(20px,5vw,64px)}
+.skip{position:absolute;inset-inline-start:-999px}.skip:focus{inset-inline-start:16px;top:16px;background:var(--bg);z-index:9;padding:8px}
+.btn-a,.btn-b{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;font-family:inherit;font-size:17px;font-weight:650;line-height:1.2;text-decoration:none;border:2px solid transparent;cursor:pointer;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+.btn-a{background:var(--co);color:#fff}.btn-a:hover{background:#083fa8}
+.btn-b{background:var(--ink);color:var(--bg)}.btn-b:hover{background:var(--link)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:block;color:var(--link);padding-block:12px;flex:none}.logo svg{display:block;height:24px;width:80px}
+nav{display:flex;gap:6px;margin-inline-start:auto}nav a{padding:10px 12px;text-decoration:none;font-weight:550;font-size:16px}nav a:hover{color:var(--link)}
+.tools{display:flex;gap:2px;align-items:center}
+.tools button{min-width:44px;height:44px;border:0;background:none;color:var(--mute);font:600 15px/1 Archivo,Cairo,sans-serif;cursor:pointer}
+.tools button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -3px var(--el)}.tools button:hover{color:var(--link)}
+.tools svg{width:20px;height:20px;display:block;margin:auto}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .w{position:relative;z-index:1;min-height:min(800px,calc(100svh - 64px));display:flex;flex-direction:column;justify-content:center;padding-block:56px;pointer-events:none}
+.hero .w>*{pointer-events:auto}
+.hero h1{font-size:clamp(38px,4.7vw,68px);max-width:10.5em}
+.hero p{max-width:34em;margin-top:22px;color:var(--mute);font-size:19px}
+.hero p,.hero h1{width:min(100%,46%)}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.art path{fill:none;stroke-linejoin:miter}.a-d{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.a-m{display:none}html[dir=rtl] .a-d{transform:scaleX(-1)}html[dir=rtl] .a-d :is(.nf,text){transform-box:fill-box;transform-origin:center;transform:scaleX(-1)}
+.b-deep{stroke:var(--deep)}.b-blue{stroke:var(--el)}.b-mid{stroke:var(--co)}.b-thin{stroke:#4dc4ff}.b-edge{stroke:var(--edge)}
+.pulse{stroke:#fff;stroke-dasharray:22 420;animation:run 4.5s linear infinite}@keyframes run{from{stroke-dashoffset:442}to{stroke-dashoffset:0}}
+.art path.p-out{fill:var(--deep);stroke:var(--el);stroke-width:2}.art path.p-in{fill:#04204a;stroke:var(--co);stroke-width:1.5}.art path.p-line{stroke:#1d6fe0;stroke-width:1}.art g>path[fill]{fill:#fff}
+.node circle{fill:var(--bg);stroke:var(--el);stroke-width:4}.node text{fill:var(--ink);font:600 19px Archivo,Cairo,sans-serif}
+/* chapters */
+.ch{position:relative;overflow:hidden}
+.ch .w{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center;padding-block:clamp(56px,8vw,112px)}
+.ch h2{font-size:clamp(40px,6.6vw,96px)}
+.lead{font-size:clamp(22px,2.3vw,30px);line-height:1.3;font-weight:550;margin-top:18px;max-width:20em;text-wrap:balance}
+html[lang=ar] .lead{line-height:1.6}
+.ch .t>p:not(.lead){margin-top:18px;max-width:36em}
+.meta{font-weight:600;font-size:16px;margin-bottom:14px}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:26px}.links a{font-weight:650;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:5px;text-decoration-thickness:2px}
+.lh{background:#26396b;color:#fff}.lh .w{padding-bottom:0;align-items:end}.lh .t{grid-column:1/8;padding-bottom:clamp(56px,8vw,112px)}.lh .pic{grid-column:8/13;justify-self:center;height:min(640px,60vw);overflow:hidden;filter:drop-shadow(0 24px 40px #0a142e88)}.lh .pic img{display:block;width:min(390px,38vw);height:auto}
+.ai{background:#00a3ff;color:#03101f}.ai .t{grid-column:1/7}.ai .pic{grid-column:7/13}
+.demo{display:grid;gap:14px}.files{display:flex;flex-wrap:wrap;gap:8px}.files li{background:#03101f;color:#fff;padding:8px 14px;font-weight:600;font-size:16px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.demo .q,.demo .a{padding:18px 22px;font-size:19px;line-height:1.45}.demo .q{background:#fff;justify-self:end;max-width:90%}.demo .a{background:#03101f;color:#fff;max-width:94%}.demo .a b{color:#5cc8ff;font-weight:600;display:block;margin-top:8px;font-size:16px}.demo small{font-size:15px}
+.em{background:#07090c;color:#f3f7fc;--deep:#04152f;--edge:#e8f3ff}.em .pic{grid-column:1/8;margin-inline-start:-64px}.em .t{grid-column:8/13}.em h2{font-size:clamp(38px,4.6vw,68px)}.emb{display:block;width:100%}.emb .p-out{fill:#04152f;stroke:var(--el);stroke-width:2}.emb .scr{fill:#020b1a}.pin{stroke:#8fb7e8;stroke-width:6}.lab{fill:#fff;font:600 24px Archivo,Cairo,sans-serif}.btn{fill:#03101f;font:700 24px Archivo,Cairo,sans-serif}
+/* open source */
+.sec{padding-block:clamp(56px,8vw,112px)}.sec h2{font-size:clamp(34px,4.4vw,60px)}
+.oss{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px 24px;margin-top:36px}
+.oss figure{grid-column:1/8}.oss img{width:100%;height:auto;display:block}.oss figcaption{margin-top:16px;max-width:36em}.oss h3{font-size:24px;line-height:1.3;font-weight:700}
+.oss ul{grid-column:8/13}.oss li a{display:block;padding:18px 0;border-top:1px solid var(--line);text-decoration:none}.oss li:last-child a{border-bottom:1px solid var(--line)}.oss li h3{font-size:21px}.oss li a:hover h3{color:var(--link)}.oss :is(li,figcaption) p{color:var(--mute);font-size:17px;line-height:1.5}
+/* paths */
+.paths{border-top:1px solid var(--line)}.paths .list{margin-top:32px}
+details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-size:clamp(28px,4.6vw,62px)}summary::-webkit-details-marker{display:none}summary:hover,details[open] summary{color:var(--link)}
+summary svg{flex:none;width:.62em;height:.62em}summary path{stroke:currentColor;stroke-width:3;fill:none}details[open] .v{display:none}
+.in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;padding:4px 0 40px}.in p{max-width:32em}.in .act{margin-top:22px}.in li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}.in li span{display:block;font-weight:400;color:var(--mute);font-size:16px}
+/* timeline */
+.time{border-top:1px solid var(--line)}.time .w{display:grid;grid-template-columns:5fr 7fr;gap:40px 64px}
+.time .bio p{color:var(--mute);margin-top:20px;max-width:30em}.aw{margin-top:28px}.aw li{padding:10px 0;font-weight:600;border-top:1px solid var(--line)}
+.tl{position:relative;padding-inline-start:52px}.tl:before,.tl i{content:"";position:absolute;inset-inline-start:11px;top:12px;bottom:12px;width:5px;background:var(--line)}.tl i{background:var(--el);transform-origin:top;transform:scaleY(var(--p,1))}
+.tl li{position:relative;padding-bottom:36px}.tl li:last-child{padding-bottom:0}.tl li:before{content:"";position:absolute;z-index:1;inset-inline-start:-50px;top:4px;width:23px;height:23px;border-radius:50%;background:var(--bg);border:5px solid var(--el)}
+.tl h3{font-size:23px;line-height:1.3;font-weight:700}.tl p{color:var(--mute)}.tl .d{color:var(--link);font-weight:600;font-size:16px}
+/* contact */
+.ct{background:var(--co);color:#fff;position:relative;overflow:hidden}.ct .art{position:absolute;inset-inline-end:0;top:0;height:100%;max-width:46%}html[dir=rtl] .ct .art{transform:scaleX(-1)}.ct .b-blue{stroke:#00a3ff}.ct .b-deep{stroke:#06142b}.ct .b-edge{stroke:#fff}.ct .b-mid{stroke:#4dc4ff}.ct .w{position:relative;padding-block:clamp(64px,9vw,128px)}
+.ct h2{font-size:clamp(38px,6.4vw,92px);max-width:11em}.mail{display:inline-block;margin-top:32px;font-size:clamp(20px,3.6vw,44px);font-weight:600;text-underline-offset:.2em;text-decoration-thickness:2px;overflow-wrap:anywhere}
+.ct .btn-a{background:#fff;color:#06142b}.ct .btn-a:hover{background:#d9f0ff}.ct .btn-b{background:#06142b;color:#fff}.ct .btn-b:hover{background:#000}.ct .links{margin-top:34px}#say{min-height:1.6em;margin-top:14px;font-weight:600}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding-block:24px;color:var(--mute);font-size:16px}
+@media(max-width:1000px){
+header{position:static}header .w{flex-wrap:wrap;gap:0 8px}.tools{margin-inline-start:auto}nav{order:3;width:100%;margin:0 -10px;justify-content:space-between;gap:0}nav a{padding:10px;font-size:15px}html{scroll-padding-top:0}
+.hero .w{min-height:0;padding-block:40px 8px}.hero h1,.hero p{width:100%}.a-d{display:none}.a-m{display:block;overflow:visible;width:100%;max-width:520px;margin-inline:auto}.a-m .node text{font-size:16px}.a-m .node circle{r:7px;stroke-width:3.5}
+.ch .w>*{grid-column:1/-1!important}.lh .t{padding-bottom:0}.lh .w{row-gap:36px}.lh .pic{height:400px}.lh .pic img{width:270px}
+.em .t{order:-1}.em .pic{margin-inline:-20px}
+.oss>*{grid-column:1/-1!important}.in,.time .w{grid-template-columns:minmax(0,1fr)}
+.act>*{flex:1 1 auto;justify-content:center}.ct .art{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pulse{animation:none;opacity:0}}
+</style></head><body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header><div class="w"><a class="logo" href="#main" aria-label="Moncef Hocine">%%LOGO%%</a>
+<nav aria-label="Main"><a href="#work" data-t="n1">Work</a><a href="#you" data-t="n2">Hire me</a><a href="#about" data-t="n3">About</a><a href="#contact" data-t="n4">Contact</a></nav>
+<div class="tools"><button data-l="en" aria-label="English">EN</button><button data-l="fr" aria-label="Français">FR</button><button data-l="ar" aria-label="العربية" lang="ar">عربي</button><button id="th" aria-label="Light or dark"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></div></div></header>
+<main id="main">
+<section class="hero">%%DESK%%<div class="w"><h1 data-t="h1"></h1><p data-t="sub"></p><div class="act"><a class="btn-a" href="#work" data-t="b1"></a><a class="btn-b" href="#contact" data-t="b2"></a></div></div>%%MOB%%</section>
+<section class="ch lh" id="work"><div class="w"><div class="t"><p class="meta" data-t="lm"></p><h2>LogisHub</h2><p class="lead" data-t="l1"></p><p data-t="l2"></p><p data-t="l3"></p><div class="links"><a href="https://logishub.app" data-t="visit"></a><a href="https://apps.apple.com/ca/app/logis-hub-home-services/id6765488193">App Store</a><a href="https://play.google.com/store/apps/details?id=com.logishub.app">Google Play</a></div></div><div class="pic"><img src="img/logishub.webp" width="620" height="1293" alt="The LogisHub app: cleaning services and recent orders"></div></div></section>
+<section class="ch ai"><div class="w"><div class="t"><p class="meta" data-t="am"></p><h2>Custom&#8203;GPT.ai</h2><p class="lead" data-t="a1"></p><p data-t="a2"></p></div><div class="pic demo"><ul class="files" dir="ltr"><li>PDF</li><li>Excel</li><li>CSV</li><li>Markdown</li><li>Text</li></ul><p class="q" data-t="q"></p><p class="a"><span data-t="ans"></span><b data-t="src"></b></p><small data-t="ex"></small></div></div></section>
+<section class="ch em"><div class="w"><div class="pic">%%EMB%%</div><div class="t"><p class="meta" data-t="em"></p><h2>Bergim Securit</h2><p class="lead" data-t="e1"></p><p data-t="e2"></p></div></div></section>
+<section class="sec"><div class="w"><h2 data-t="oh"></h2><div class="oss"><figure><a href="https://github.com/moxer-mmh/sysdx"><img src="img/sysdx.webp" width="1400" height="706" loading="lazy" alt="sysdx running in a terminal: a list of system services with details beside it"></a><figcaption><h3>sysdx</h3><p data-t="o1"></p></figcaption></figure><ul>
+<li><a href="https://github.com/moxer-mmh/Tweeza"><h3>Tweeza</h3><p data-t="o2"></p></a></li><li><a href="https://github.com/moxer-mmh/Smart-Farm"><h3>Smart Farm</h3><p data-t="o3"></p></a></li><li><a href="https://github.com/moxer-mmh/audio_align"><h3>audio_align</h3><p data-t="o4"></p></a></li><li><a href="https://github.com/moxer-mmh/minisoft-compiler"><h3>MiniSoft</h3><p data-t="o5"></p></a></li></ul></div><div class="links"><a href="https://github.com/moxer-mmh" data-t="gh"></a></div></div></section>
+<section class="sec paths" id="you"><div class="w"><h2 data-t="ph"></h2><div class="list">
+<details name="p" open><summary class="big"><span data-t="p1"></span><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path class="v" d="M12 2v20"/></svg></summary><div class="in"><div><p data-t="p1d"></p><div class="act"><a class="btn-a" href="#contact" data-t="p1c"></a></div></div><ul><li><b data-t="s1"></b><span data-t="s1d"></span></li><li><b data-t="s2"></b><span data-t="s2d"></span></li><li><b data-t="s3"></b><span data-t="s3d"></span></li><li><b data-t="s4"></b><span data-t="s4d"></span></li></ul></div></details>
+<details name="p"><summary class="big"><span data-t="p2"></span><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path class="v" d="M12 2v20"/></svg></summary><div class="in"><div><p data-t="p2d"></p><div class="act"><button class="btn-a cv" data-t="cv"></button></div></div><ul dir="ltr"><li>Python, TypeScript, C, Java, SQL</li><li>React, FastAPI, Express, Tailwind</li><li>LangGraph, LangChain, OpenAI API, RAG</li><li>PostgreSQL, Redis, Docker, AWS S3</li><li>FreeRTOS, GCC ARM, Tauri</li></ul></div></details>
+<details name="p"><summary class="big"><span data-t="p3"></span><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path class="v" d="M12 2v20"/></svg></summary><div class="in"><div><p data-t="p3d"></p><div class="act"><a class="btn-a" href="#contact" data-t="b2"></a></div></div><ul><li data-t="p3a"></li><li data-t="p3b"></li><li data-t="p3e"></li></ul></div></details>
+</div></div></section>
+<section class="sec time" id="about"><div class="w"><div class="bio"><h2 data-t="bh"></h2><p data-t="b_1"></p><p data-t="b_2"></p><ul class="aw"><li data-t="w1"></li><li data-t="w2"></li><li data-t="w3"></li></ul></div>
+<ol class="tl" id="tl"><i aria-hidden="true"></i><li><p class="d" data-t="t1d"></p><h3>Bergim Securit</h3><p data-t="t1"></p></li><li><p class="d" data-t="t2d"></p><h3>LogisHub</h3><p data-t="t2"></p></li><li><p class="d" data-t="t3d"></p><h3>CustomGPT.ai</h3><p data-t="t3"></p></li><li><p class="d" data-t="t4d"></p><h3 data-t="t4h"></h3><p data-t="t4"></p></li><li><p class="d" data-t="t5d"></p><h3>USTHB</h3><p data-t="t5"></p></li></ol></div></section>
+<section class="ct" id="contact">%%END%%<div class="w"><h2 data-t="ch"></h2><a class="mail" dir="ltr" id="mail" href="mailto:moncef.hocinee@gmail.com">moncef.hocinee@gmail.com</a><div class="act"><button class="btn-a" id="cp" data-t="copy"></button><button class="btn-b cv" data-t="cv"></button></div><p id="say" role="status"></p><div class="links"><a href="https://www.linkedin.com/in/mohamed-abdel-moncef-hocine/">LinkedIn</a><a href="https://github.com/moxer-mmh">GitHub</a><a href="https://www.upwork.com/freelancers/~01b7537e0d1f510e06">Upwork</a></div></div></section>
+</main>
+<footer><div class="w"><span data-t="ft"></span><span>© 2026</span></div></footer>
+<script>{
+const T=%%T%%,R=document.documentElement,$=s=>document.querySelectorAll(s),say=document.getElementById('say');
+const tr=k=>T[R.lang][k];
+const set=l=>{R.lang=l;R.dir=l==='ar'?'rtl':'ltr';$('[data-t]').forEach(e=>{const v=tr(e.dataset.t);if(v)e.textContent=v});$('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));say.textContent='';try{localStorage.setItem('mh-lang',l)}catch(e){}};
+$('[data-l]').forEach(b=>b.onclick=()=>set(b.dataset.l));
+document.getElementById('th').onclick=()=>{const d=R.dataset.theme?R.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;R.dataset.theme=d?'light':'dark'};
+document.getElementById('cp').onclick=()=>{const m='moncef.hocinee@gmail.com';navigator.clipboard.writeText(m).then(()=>say.textContent=tr('copied')).catch(()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('mail'));getSelection().removeAllRanges();getSelection().addRange(r)})};
+$('.cv').forEach(b=>b.onclick=()=>{b.textContent=tr('cvn');setTimeout(()=>b.textContent=tr('cv'),2600)});
+const tl=document.getElementById('tl');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const f=()=>{const r=tl.getBoundingClientRect();tl.style.setProperty('--p',Math.max(.03,Math.min(1,(innerHeight*.75-r.top)/r.height)))};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()}
+let l;try{l=localStorage.getItem('mh-lang')}catch(e){}
+l=l||(navigator.language||'en').slice(0,2);set(T[l]?l:'en');
+}</script></body></html>
